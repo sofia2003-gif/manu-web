@@ -12,6 +12,9 @@
 /.next/
 /out/
 
+# Scripts (mantener en repo pero hacer ejecutables)
+# start.sh y start.ps1 están en el repo
+
 # production
 /build
 
