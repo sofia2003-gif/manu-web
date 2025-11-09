@@ -1,0 +1,23 @@
+═══════════════════════════════════════════════════════════════
+  COMANDOS PARA CORRER EL PROYECTO - COPIA Y PEGA UNO POR UNO
+═══════════════════════════════════════════════════════════════
+
+1. Limpiar cache:
+   Remove-Item -Recurse -Force .next -ErrorAction SilentlyContinue
+
+2. Instalar dependencias (solo si no tienes node_modules):
+   pnpm install
+
+3. Crear base de datos:
+   $env:DATABASE_URL="file:./prisma/dev.db"; pnpm prisma db push
+
+4. Correr servidor:
+   pnpm dev
+
+═══════════════════════════════════════════════════════════════
+
+O usa el script automático:
+   .\start.ps1
+
+═══════════════════════════════════════════════════════════════
+

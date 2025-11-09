@@ -1,0 +1,38 @@
+---
+title: "DevSecOps simple: por dónde arrancar"
+description: "Seguridad desde el día 0. Pipelines, escaneo y costos."
+date: "2024-11-06"
+tags:
+  - devsecops
+  - seguridad
+  - aws
+---
+
+DevSecOps no es otra buzzword. Es construir con seguridad desde el arranque.
+
+## Los básicos
+
+- *IAM* bien hecho: mínimo privilegio, roles, rotación.
+- *Pipelines* con escaneo SAST/DAST.
+- *Artefactos* firmados y versionados.
+- *Observabilidad*: logs, métricas, alertas.
+- *Costos* vigilados desde el día 1.
+
+## Pipeline tipo (simple)
+
+1. Build y tests.
+2. SAST (código).
+3. Análisis de dependencias.
+4. Scan de contenedor.
+5. Deploy a entorno con permisos mínimos.
+
+## En AWS
+
+- *GuardDuty, Security Hub, WAF, KMS, SSM*.
+- Etiquetas por costo y ambiente.
+- Backups y DR básicos.
+
+Empezá chico, medí y mejorá.
+
+*CTA:* querés un pipeline listo y simple, *lo armamos en 1:1*.
+

@@ -1,0 +1,56 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Lead {
+  id        String   @id @default(cuid())
+  email     String
+  name      String?
+  source    String? // newsletter, waitlist, etc.
+  createdAt DateTime @default(now())
+
+  @@index([email])
+  @@index([source])
+}
+
+model Contact {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  message   String
+  createdAt DateTime @default(now())
+
+  @@index([email])
+}
+
+model Testimonial {
+  id        String   @id @default(cuid())
+  name      String
+  role      String
+  text      String
+  rating    Int      @default(5) // 1-5
+  createdAt DateTime @default(now())
+
+  @@index([rating])
+}
+
+model Booking {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  service   String
+  datetime  String   // ISO string
+  notes     String?
+  createdAt DateTime @default(now())
+
+  @@index([email])
+}
+
